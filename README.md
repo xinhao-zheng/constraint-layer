@@ -30,7 +30,7 @@ guide in [`paper/README.md`](paper/README.md).
 ```
 constraint-layer/
 ├── README.md                         # this file · 本文件
-├── LICENSE                           # MIT (code · 代码)
+├── LICENSE                           # MITNC-1.0 (code · 代码)
 ├── requirements.txt                  # scripts/ dependencies · 脚本依赖
 ├── paper/
 │   ├── README.md                     # build & arXiv submission guide · 编译与投稿
@@ -127,6 +127,6 @@ UTF-8, no BOM. · UTF-8，无 BOM。
 
 ## License | 许可
 
-Code under `scripts/` is MIT (see `LICENSE`). The manuscript text and figures
+Code under `scripts/` is licensed under [MITNC-1.0](LICENSE). The manuscript text and figures
 are intended for distribution under CC BY 4.0 on arXiv.
-`scripts/` 下代码采用 MIT（见 `LICENSE`）；论文正文与配图拟以 CC BY 4.0 在 arXiv 分发。
+`scripts/` 下代码采用 [MITNC-1.0](LICENSE)；论文正文与配图拟以 CC BY 4.0 在 arXiv 分发。
